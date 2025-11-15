@@ -7,8 +7,13 @@ This repository contains a simple Publish/Subscribe middleware implementation in
 
 
 **Quick Links**
-- **Code:** `server.py`, `client.py` in repository root
-- **Task demos:** Attachments / demo files to be added by the team
+
+- **Task 1:** [Task1 — The Client-Server Application](Task1%20The%20Client-Server%20Application/)
+- **Task 2:** [Task2 — Publishers and Subscribers](Task2%20Publishers%20and%20Subscribers/)
+- **Task 3:** [Task3 — Topic-Based Filtering](Task3%20Topic-Based%20Filtering/)
+- **Demos:** [`demos`](demos/) — recorded screencasts 
+
+
 
 ## **Task 1 — The Client-Server Application**
 
